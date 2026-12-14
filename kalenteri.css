@@ -1,0 +1,156 @@
+
+.varaus {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 32px;
+}
+
+.nuolet {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.nuolet h2 {
+  margin: 0;
+  color: var(--text);
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.nuolet button {
+  width: 44px;
+  height: 44px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.nuolet button:hover:enabled {
+  background: var(--wine-bright);
+}
+
+.nuolet button:disabled {
+  opacity: 0.3;
+}
+
+
+.viikonpaivat,
+.paivat {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  text-align: center;
+}
+
+.viikonpaivat {
+  margin-bottom: 8px;
+  color: var(--muted);
+}
+
+.paivat button {
+  aspect-ratio: 1 / 1;
+  padding: 0;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.paivat button:hover:enabled {
+  border-color: var(--wine-bright);
+}
+
+.paivat button:disabled {
+  background: transparent;
+  color: var(--muted);
+  opacity: 0.4;
+}
+
+.paivat .valittu-paiva {
+  background: var(--wine);
+  border-color: var(--wine-bright);
+  font-weight: bold;
+}
+
+
+.vuoro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+  padding: 16px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--wine-bright);
+  border-radius: 8px;
+}
+
+.vuoro p {
+  margin: 0;
+}
+
+.vuoro small {
+  color: var(--muted);
+}
+
+.vuoro button {
+  min-width: 120px;
+  padding: 10px 18px;
+  background: var(--wine);
+  color: #fff;
+  border: 1px solid var(--wine-bright);
+  border-radius: 6px;
+}
+
+.vuoro button:hover:enabled {
+  background: var(--wine-bright);
+}
+
+.vuoro button:disabled {
+  background: transparent;
+  color: var(--muted);
+  border-color: var(--border);
+}
+
+.vuoro button.valittu {
+  background: var(--text);
+  color: var(--wine);
+  font-weight: bold;
+}
+
+
+.yhteenveto {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.jatka {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 16px 40px;
+  background: var(--wine);
+  color: #fff;
+  border: 1px solid var(--wine-bright);
+  border-radius: 40px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.jatka:hover {
+  background: var(--wine-bright);
+  color: #fff;
+}
+
+@media (max-width: 800px) {
+  .varaus {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ota yhteyttä | Studio Vino</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Poppins:wght@300;400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="ylapalkki.css">
+  <link rel="stylesheet" href="tunnelma.css">
+  <link rel="stylesheet" href="yhteystiedot.css">
+</head>
+<body>
+
+  <header class="ylapalkki">
+    <a href="index.html" class="logo"><span>studio</span>Vino</a>
+
+    <input type="checkbox" id="valikko-auki">
+    <label for="valikko-auki" class="valikko-nappi" title="Valikko">☰</label>
+
+    <nav class="paavalikko" aria-label="Päävalikko">
+      <a href="avoin-studio.html">Avoin studio</a>
+      <a href="dreijauskurssit.html">Dreijauskurssit</a>
+      <a href="yrityksille.html">Yrityksille ja ryhmille</a>
+      <a href="valokuvaamo.html">Valokuvaamo</a>
+      <a href="meista.html">Meistä</a>
+      <a href="yhteystiedot.html">Ota yhteyttä</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="yhteys">
+
+      <div class="yhteys-teksti">
+        <h1>Onko sinulla idea, kysymys tai juhlat tulossa?</h1>
+        <p>Kerro meille, mitä suunnittelet. Autamme valitsemaan kurssin, juhla-ajan tai valokuvaamon, vaikka suunnitelma olisi vielä vähän vino.</p>
+        <p>Vastaamme yleensä kahden arkipäivän kuluessa.</p>
+
+        <address>
+          <strong>Studio Vino</strong><br>
+          Studiovinontie 15<br>
+          3210 Siltanen<br>
+          sähköposti@studiovino.fi<br>
+          040 123 4567
+        </address>
+      </div>
+
+      <form class="yhteyslomake">
+        <h2>Ota yhteyttä</h2>
+
+        <div class="kentta">
+          <label for="etunimi">Etunimi *</label>
+          <input type="text" id="etunimi" autocomplete="given-name" required>
+        </div>
+
+        <div class="kentta">
+          <label for="sukunimi">Sukunimi *</label>
+          <input type="text" id="sukunimi" autocomplete="family-name" required>
+        </div>
+
+        <div class="kentta">
+          <label for="email">Sähköposti *</label>
+          <input type="email" id="email" autocomplete="email" required>
+        </div>
+
+        <div class="kentta">
+          <label for="puhelin">Puhelinnumero</label>
+          <input type="tel" id="puhelin" autocomplete="tel">
+        </div>
+
+        <div class="kentta levea">
+          <label for="aihe">Mitä asiasi koskee? *</label>
+          <select id="aihe" required>
+            <option value="">Valitse</option>
+            <option>Dreijauskurssi</option>
+            <option>Studion vuokraus juhliin</option>
+            <option>Valokuvaamon varaus</option>
+            <option>Muu asia</option>
+          </select>
+        </div>
+
+        <div class="kentta levea">
+          <label for="yritys">Yrityksen tai ryhmän nimi</label>
+          <input type="text" id="yritys" autocomplete="organization">
+        </div>
+
+        <div class="kentta levea">
+          <label for="viesti">Viesti *</label>
+          <textarea id="viesti" rows="5" required></textarea>
+        </div>
+
+        <div class="hyvaksynta levea">
+          <input type="checkbox" id="hyvaksyn" required>
+          <label for="hyvaksyn">Hyväksyn, että tietojani käytetään yhteydenottooni vastaamiseen. *</label>
+        </div>
+
+        <input type="submit" value="Lähetä">
+      </form>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Studio Vino. Kuvitteellinen studio, tehty kurssityönä.</p>
+  </footer>
+
+</body>
+</html>

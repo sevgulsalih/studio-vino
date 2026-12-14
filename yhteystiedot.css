@@ -1,0 +1,112 @@
+
+.yhteys {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  padding: 48px;
+}
+
+.yhteys-teksti h1 {
+  margin-bottom: 24px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+
+.yhteys-teksti p {
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.yhteys-teksti address {
+  margin-top: 32px;
+  padding-left: 20px;
+  border-left: 4px solid var(--wine-bright);
+  line-height: 1.8;
+}
+
+
+.yhteyslomake {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: none;
+}
+
+.yhteyslomake h2,
+.yhteyslomake .levea {
+  grid-column: 1 / -1;
+}
+
+.yhteyslomake h2 {
+  margin: 0;
+}
+
+
+.kentta input,
+.kentta select,
+.kentta textarea {
+  display: block;
+  width: 100%;
+  padding: 10px 4px;
+  background: transparent;
+  color: var(--text);
+  border: none;
+  border-bottom: 2px solid var(--rosewood);
+  border-radius: 0;
+  font: inherit;
+}
+
+.kentta input:focus,
+.kentta select:focus,
+.kentta textarea:focus {
+  background: var(--surface);
+  border-bottom-color: var(--wine-bright);
+}
+
+.kentta option {
+  background: var(--surface);
+}
+
+.kentta textarea {
+  resize: vertical;
+}
+
+.hyvaksynta {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.hyvaksynta input {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  accent-color: var(--wine-bright);
+}
+
+.yhteyslomake input[type="submit"] {
+  width: 100%;
+  padding: 14px 28px;
+  border-radius: 30px;
+}
+
+
+@media (max-width: 900px) {
+  .yhteys {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .yhteys {
+    padding: 24px;
+  }
+
+  .yhteyslomake {
+    grid-template-columns: 1fr;
+  }
+}

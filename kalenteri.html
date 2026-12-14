@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varaa aika | Studio Vino</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Poppins:wght@300;400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="ylapalkki.css">
+  <link rel="stylesheet" href="tunnelma.css">
+  <link rel="stylesheet" href="kalenteri.css">
+</head>
+<body>
+
+  <header class="ylapalkki">
+    <a href="index.html" class="logo"><span>studio</span>Vino</a>
+
+    <input type="checkbox" id="valikko-auki">
+    <label for="valikko-auki" class="valikko-nappi" title="Valikko">☰</label>
+
+    <nav class="paavalikko" aria-label="Päävalikko">
+      <a href="avoin-studio.html">Avoin studio</a>
+      <a href="dreijauskurssit.html">Dreijauskurssit</a>
+      <a href="yrityksille.html">Yrityksille ja ryhmille</a>
+      <a href="valokuvaamo.html">Valokuvaamo</a>
+      <a href="meista.html">Meistä</a>
+      <a href="yhteystiedot.html">Ota yhteyttä</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <p><a href="avoin-studio.html">← Avoin studio</a></p>
+      <h1>Varaa aika</h1>
+      <p>Studio on auki klo 6.00–23.30, ja yksi vuoro kestää 6 tuntia. Valitse päivä kalenterista, niin näet sen ajat.</p>
+
+      <div class="varaus">
+        <div>
+          <div class="nuolet">
+            <button type="button" id="edellinen-kk" aria-label="Edellinen kuukausi">‹</button>
+            <h2 id="kk-nimi">Kuukausi</h2>
+            <button type="button" id="seuraava-kk" aria-label="Seuraava kuukausi">›</button>
+          </div>
+
+          <div class="viikonpaivat">
+            <span>ma</span>
+            <span>ti</span>
+            <span>ke</span>
+            <span>to</span>
+            <span>pe</span>
+            <span>la</span>
+            <span>su</span>
+          </div>
+
+          <div class="paivat" id="paivat"></div>
+        </div>
+
+        <div>
+          <div class="nuolet">
+            <button type="button" id="edellinen-paiva" aria-label="Edellinen päivä">‹</button>
+            <h2 id="paiva-nimi" aria-live="polite">Päivä</h2>
+            <button type="button" id="seuraava-paiva" aria-label="Seuraava päivä">›</button>
+          </div>
+
+          <div id="ajat"></div>
+        </div>
+      </div>
+
+      <div class="yhteenveto">
+        <h2>Valitsemasi ajat</h2>
+        <p id="ei-valintoja">Et ole vielä valinnut aikoja.</p>
+        <ul id="valitut"></ul>
+        <a href="yhteystiedot.html" class="jatka">Jatka varaukseen</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Studio Vino. Kuvitteellinen studio, tehty kurssityönä.</p>
+  </footer>
+
+  <script src="kalenteri.js"></script>
+
+</body>
+</html>

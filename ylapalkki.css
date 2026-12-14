@@ -1,0 +1,80 @@
+header.ylapalkki {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 28px 40px;
+  background: #2A1218;
+  border-bottom: none;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.ylapalkki .logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  font-size: 2.8rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.ylapalkki .logo span {
+  font-family: Poppins, sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+
+.ylapalkki .paavalikko {
+  display: flex;
+  gap: 36px;
+}
+
+.ylapalkki .paavalikko a {
+  color: #F3E8E8;
+  font-family: Poppins, sans-serif;
+  font-weight: 300;
+  text-decoration: none;
+}
+
+.ylapalkki .paavalikko a:hover {
+  text-decoration: underline;
+}
+
+#valikko-auki,
+.ylapalkki .valikko-nappi {
+  display: none;
+}
+
+/* Puhelin: kategoriat aukeavat napista */
+@media (max-width: 900px) {
+  header.ylapalkki {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 24px;
+  }
+
+  .ylapalkki .valikko-nappi {
+    display: block;
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
+  }
+
+  .ylapalkki .paavalikko {
+    display: none;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+  }
+
+  #valikko-auki:checked ~ .paavalikko {
+    display: flex;
+  }
+}
